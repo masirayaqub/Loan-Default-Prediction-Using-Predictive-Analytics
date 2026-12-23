@@ -95,7 +95,6 @@ The full analysis is in one notebook: `Loan_Default_Prediction_Using_Predictive_
 ```
 ├── Loan_Default_Prediction_Using_Predictive_Analytics.ipynb   # full analysis
 ├── credit_risk_dataset.csv                                    # dataset (from Kaggle)
-├── Loan_Default_Prediction_Using_Predictive_Analytics.html    # exported report
 └── README.md
 ```
 
